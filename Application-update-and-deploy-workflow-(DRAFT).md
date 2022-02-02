@@ -4,6 +4,7 @@
 1. `git pull`
 1. Make our Omeka (file) changes (version upgrade, new module, new theme)
   * Upgrades
+    * Review the changes in the new version
     * Download source files from https://github.com/omeka/omeka-s/releases
     * Run our custom upgrade script (to be created)
     * Might need to upgrade modules or themes as well
