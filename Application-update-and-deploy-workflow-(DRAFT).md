@@ -16,9 +16,13 @@
 1. Get approval
 
 ### On libapps.libraries.uc.edu
+1. Back up the /var/www/omekas
 1. `cd /var/www/omekas`
 1. `git checkout production`
 1. `git pull`
 1. `git merge qa`
 1. In Omeka S, activate any new themes, modules, etc.
 1. Verify everything works
+
+### How to back out
+1. Restore the backup file
