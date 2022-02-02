@@ -3,6 +3,10 @@
 1. `git checkout qa`
 1. `git pull`
 1. Make our Omeka (file) changes (version upgrade, new module, new theme)
+  * Upgrades
+    * Download source files from https://github.com/omeka/omeka-s/releases
+    * Run our custom upgrade script (to be created)
+    * Might need to upgrade modules or themes as well
 1. Verify the changes work on libappstest
 1. Commit changes to git: `git add .`, `git commit -m "Upgrade to version x.x.x"`
 1. `git push origin qa`
