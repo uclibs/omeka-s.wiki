@@ -1,7 +1,22 @@
 ### On libappstest.libraries.uc.edu
+1. `sudo su - apache`
 1. `cd /var/www/omekas`
 1. `git checkout qa`
 1. `git pull`
+1. `git checkout -b upgrade-3-1-1`
+1. Go to https://omeka.org/s/download/ and copy the download button link
+1. `cd /tmp`
+1. `wget <copied link>`
+1. `unzip filename.zip`
+1. `cp -R /tmp/omeka-s/* /var/www/omekas/`
+1. `cd /var/www/omekas`
+1. `git status` (to see what files have changed)
+1. `git checkout config/local.config.php` (Restore the config/local.config.php file)
+1. Use `git add` to stage all of the modified files
+
+
+
+
 1. Make our Omeka (file) changes (version upgrade, new module, new theme)
   * Upgrades
     * Review the changes in the new version
