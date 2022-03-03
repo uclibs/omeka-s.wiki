@@ -23,7 +23,7 @@
 1. Might need to upgrade modules or themes as well
 1. Verify the changes work on libappstest
 1. Commit changes to git: `git add .`, `git commit -m "Upgrade to version x.x.x"`
-1. `git push origin qa`
+1. `git push origin upgrade-3-1-1`
 
 ### Change Management
 1. Submit change request
