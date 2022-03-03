@@ -8,6 +8,7 @@
 1. `cd /tmp`
 1. `wget <copied link>`
 1. `unzip filename.zip`
+1. `rm -rf /tmp/omeka-s/config` (Remove the config directory so we don't overwrite our custom config)
 1. `cp -R /tmp/omeka-s/* /var/www/omekas/`
 1. `cd /var/www/omekas`
 1. `git status` (to see what files have changed)
