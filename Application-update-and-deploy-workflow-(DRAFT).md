@@ -12,6 +12,7 @@
 1. `cd /var/www/omekas`
 1. `git status` (to see what files have changed)
 1. `git checkout config/local.config.php` (Restore the config/local.config.php file)
+1. **Restore the database.ini file**
 1. Use `git add` to stage all of the modified files
 1. `git commit -m "Upgrade to 3.1.1"`
 1. `git push origin upgrade-3-1-1`
