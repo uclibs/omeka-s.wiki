@@ -1,6 +1,6 @@
 ### On libappstest.libraries.uc.edu
-## Disable all plugins
-## Backup Database
+#### -Disable all plugins
+#### -Backup Database
 1. `sudo su - apache`
 1. `cd /var/www/omekas`
 1. `git checkout qa`
