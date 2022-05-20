@@ -1,9 +1,12 @@
 ### On libappstest.libraries.uc.edu
+## Disable all plugins
+## Backup Database
 1. `sudo su - apache`
 1. `cd /var/www/omekas`
 1. `git checkout qa`
 1. `git pull`
-1. `git checkout -b upgrade-3-1-1`
+1. `(check omeka s for latest version, then modify following line accordingly)
+1. `git checkout -b upgrade-3-1-1` 
 1. Go to https://omeka.org/s/download/ and copy the download button link
 1. `cd /tmp`
 1. `wget <copied link>`
