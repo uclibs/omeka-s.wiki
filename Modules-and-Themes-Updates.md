@@ -1,0 +1,7 @@
+# Overview
+The package of Omeka S doesn’t come with any modules, and only one theme, the default theme. 
+
+* So there’s little overwriting that would happen.
+* Generally, you take the modules folder (and subfolders) from your previous version and just carry them over to the new one.
+* Updating the base or core is separate from updating the modules.
+
