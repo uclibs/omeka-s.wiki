@@ -5,3 +5,7 @@ The package of Omeka S doesn’t come with any modules, and only one theme, the 
 * Generally, you take the modules folder (and subfolders) from your previous version and just carry them over to the new one.
 * Updating the base or core is separate from updating the modules.
 
+#Updates
+
+# Test Site vs. Production
+* Many modules will be installed on test site, and not on Production
