@@ -1,6 +1,6 @@
 ### On libappstest.libraries.uc.edu
 #### -Disable all plugins
-#### -Backups
+#### -Backup - (from source - all files)
 ##### -Database
 ##### -Folders: Files, Modules, Themes
 
@@ -38,6 +38,7 @@
 ### Change Management
 1. Submit change request
 1. Get approval
+1. Use/create templates for test and backout plan.
 
 
 ### On libapps.libraries.uc.edu
@@ -50,4 +51,4 @@
 1. Verify everything works
 
 ### How to back out
-1. Restore the backup file
+1. Restore the backup file (backup the omek
