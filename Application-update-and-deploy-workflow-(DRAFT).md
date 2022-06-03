@@ -30,10 +30,15 @@
 1. Verify the changes work on libappstest
 1. Commit changes to git: `git add .`, `git commit -m "Upgrade to version x.x.x"`
 1. `git push origin upgrade-3-1-1`
+1. Create a pull request to merge update branch into qa branch
+1. Review and merge pull request
+1. Git checkout qa (until next upgrade branch)
+
 
 ### Change Management
 1. Submit change request
 1. Get approval
+
 
 ### On libapps.libraries.uc.edu
 1. Back up the /var/www/omekas
