@@ -7,11 +7,8 @@ The package of Omeka S doesn’t come with any modules, and only one theme, the 
 ## Installation of Modules and Themes 
 * The easiest way to install a module or a theme is to use the module "Easy Install". This lists "official" modules and themes, but also those found on the web in other areas (github ex).
 
-## Updates- Procedure
-* Test
-* > Updates will be done on new branch on test, checked, then committed
-* >
-* Once merged into QA, will be merged to production
+## Update Module/Theme Procedure
+
 
 ## Exclusions from GIT, on both test and production
 * Themes 
