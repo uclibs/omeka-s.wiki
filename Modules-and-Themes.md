@@ -9,7 +9,8 @@ The package of Omeka S doesn’t come with any modules, and only one theme, the 
 
 ## Updates- Procedure
 * Test
-** Updates will be done on new branch on test
+* > Updates will be done on new branch on test, checked, then committed
+* >
 * Once merged into QA, will be merged to production
 
 ## Exclusions from GIT, on both test and production
