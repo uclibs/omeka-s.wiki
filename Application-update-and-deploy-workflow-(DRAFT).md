@@ -1,9 +1,14 @@
-### On libappstest.libraries.uc.edu
-#### -Disable all plugins
-#### -Backup - (from source - all files)
-##### -Database
-##### -Folders: Files, Modules, Themes
-
+## On libappstest.libraries.uc.edu
+### Exclusions from GIT, on both test and production
+* Themes 
+* Modules
+* Logs
+### Preparation for Updates- Procedure
+1. Disable all plugins
+1. Backup - (from source - all files)
+1. Database Backup
+1. Backup Folders Not included in GIT: Files, Modules, Themes
+### Git Procedure 
 1. `sudo su - apache`
 1. `cd /var/www/omekas`
 1. `git checkout qa`
@@ -41,14 +46,17 @@
 1. Use/create templates for test and backout plan.
 
 
-### On libapps.libraries.uc.edu
+### Push Updates to Production:  
 1. Back up the /var/www/omekas
+1. Backup modules and themes directory
+1. Database backup
 1. `cd /var/www/omekas`
 1. `git checkout production`
 1. `git pull`
 1. `git merge qa`
-1. In Omeka S, activate any new themes, modules, etc.
+1. Re-activate any new modules, check themes, etc. 
 1. Verify everything works
 
 ### How to back out
-1. Restore the backup file (backup the omek
+1. Restore the backup file (backup the omekas directory)
+
