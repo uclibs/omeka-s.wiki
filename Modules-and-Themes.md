@@ -5,6 +5,7 @@ The package of Omeka S doesn’t come with any modules, and only one theme, the 
 
 ## Installation of Modules and Themes 
 * Generally,we take the modules folder (and subfolders) from your previous version and just carry them over to the new one.
+* The modules and themes directory will be backed up before each update. 
 * Updating the base or core is separate from updating the modules.
 * The easiest way to install a module or a theme is to use the module "Easy Install". This lists "official" modules and themes, but also those found on the web in other areas (github ex).
 * Modules and Themes are not included in GIT.
