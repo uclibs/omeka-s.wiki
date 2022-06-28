@@ -4,7 +4,7 @@
 * Modules
 * Logs
 ### Preparation for Updates- Procedure
-1. Disable all plugins
+1. Deactivate all modules in Omeka S admin interface
 1. Backup - Files (from source - all files): `cd /var/www; tar -czf ~/omekas-files-backup-yyymmdd.tar.gz omekas`
 1. Database Backup: `mysqldump -h <host.url> -u <user> -p <database name> > ~/omekas-db-backup-yyyymmdd.mysql`
 
