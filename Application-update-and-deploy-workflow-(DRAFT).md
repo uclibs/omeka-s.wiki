@@ -5,10 +5,8 @@
 * Logs
 ### Preparation for Updates- Procedure
 1. Disable all plugins
-1. Backup - Files (from source - all files)
-1. Backup Modules and Themes Directory
+1. Backup - Files (from source - all files): `cd /var/www; tar -czf ~/omekas-backup-yyymmdd.tar.gz omekas`
 1. Database Backup
-1. Backup Folders Not included in GIT: Files, Modules, Themes
 
 ## All updates, other than content related, will go through change management process at UCit. 
 ### Git Procedure 
