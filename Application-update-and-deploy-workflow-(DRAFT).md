@@ -59,5 +59,5 @@
 1. Verify everything works
 
 ### How to back out
-1. Restore the backup file (backup the omekas directory)
+1. Restore the backup file and/or database backup.
 
