@@ -38,8 +38,8 @@
 1. `git push origin upgrade-3-1-1`
 1. Create a pull request to merge update branch into qa branch
 1. Review and merge pull request
-1. git checkout qa (until next upgrade branch)
-1. git pull origin qa (update the files on the server)
+1. `git checkout qa` (until next upgrade branch)
+1. `git pull origin qa` (update the files on the server)
 
 
 ### Change Management
