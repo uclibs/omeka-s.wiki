@@ -49,6 +49,7 @@
 
 ### Push Updates to Production:  
 1. Deactivate all modules in Omeka S admin interface
+1. Remove unwanted themes (modules?)
 1. `sudo su - apache`
 1. Back up the /var/www/omekas
 1. Backup modules and themes directory
