@@ -50,9 +50,12 @@
 ### Push Updates to Production:  
 1. Back up the /var/www/omekas
 1. Backup modules and themes directory
+1. Do git status and backup any modified files
 1. Database backup
 1. `cd /var/www/omekas`
-1. `git checkout production`
+1. `git checkout qa`
+1. `git pull`
+1. `git checkout -f production`
 1. `git pull`
 1. `git merge qa`
 1. Re-activate any new modules, check themes, etc. 
