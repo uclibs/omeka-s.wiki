@@ -58,6 +58,7 @@
 1. `git checkout -f production`
 1. `git pull`
 1. `git merge qa`
+1. `git push origin production`
 1. Re-activate any new modules, check themes, etc. 
 1. Verify everything works
 
