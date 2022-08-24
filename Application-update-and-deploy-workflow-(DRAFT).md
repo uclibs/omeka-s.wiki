@@ -48,6 +48,7 @@
 
 
 ### Push Updates to Production:  
+1. Deactivate all modules in Omeka S admin interface
 1. Back up the /var/www/omekas
 1. Backup modules and themes directory
 1. Do git status and backup any modified files
