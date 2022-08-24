@@ -1,7 +1,6 @@
 ## On libappstest.libraries.uc.edu
 ### Exclusions from GIT, on both test and production
-* Themes 
-* Modules
+
 * Logs
 ### Preparation for Updates- Procedure
 1. Deactivate all modules in Omeka S admin interface
