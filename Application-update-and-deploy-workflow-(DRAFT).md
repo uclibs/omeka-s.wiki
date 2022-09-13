@@ -52,11 +52,11 @@
 1. Deactivate all modules in Omeka S admin interface
 1. Set apache user as owner of all Omeka files: `sudo chown -R apache:apache /var/www/omekas`
 1. Remove unwanted themes (modules?)
-1. `sudo su - apache`
-1. Back up the /var/www/omekas
-1. Backup modules and themes directory
-1. Do git status and backup any modified files
-1. Database backup
+1. Switch to apache user: `sudo su - apache`
+1. Back up the /var/www/omekas directory: `cd /var/www; tar -czf ~/omekas-files-backup-yyymmdd.tar.gz omekas`
+1. Back up the database: `mysqldump -h <host.url> -u <user> -p <database name> > ~/omekas-db-backup-yyyymmdd.mysql`
+1. Check for modified files: `cd /var/www/omekas; git status`
+1. Backup any modified files and resolve changes
 1. `cd /var/www/omekas`
 1. `git checkout qa`
 1. `git pull`
