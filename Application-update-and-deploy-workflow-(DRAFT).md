@@ -57,13 +57,9 @@
 1. Back up the database: `mysqldump -h <host.url> -u <user> -p <database name> > /var/www/backups/omekas-db-backup-yyyymmdd.mysql`
 1. Check for modified files: `cd /var/www/omekas; git status`
 1. Backup any modified files and resolve changes
-1. `cd /var/www/omekas`
-1. `git checkout qa`
-1. `git pull`
+1. On GitHub.com, create a pull request to merge the qa branch into the production branch.
 1. `git checkout -f production`
 1. `git pull`
-1. `git merge qa`
-1. `git push origin production`
 1. Re-activate any new modules, check themes, etc. 
 1. Verify everything works
 1. Update the change request
