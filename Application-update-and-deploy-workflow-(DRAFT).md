@@ -45,6 +45,7 @@
 1. Submit change request
 1. Get approval
 1. Use/create templates for test and backout plan.
+1. Notify stakeholders
 
 
 ### Push Updates to Production:  
@@ -64,6 +65,7 @@
 1. `git push origin production`
 1. Re-activate any new modules, check themes, etc. 
 1. Verify everything works
+1. Update the change request
 
 ### How to back out
 1. Restore the backup file and/or database backup.
