@@ -13,4 +13,20 @@ The package of Omeka S doesn’t come with any modules, and only one theme, the 
 * Many modules will be installed on test site, and not on Production
 ## Update Module/Theme Procedure
 * Updates should be done within Omeka S using in- application tools
+## Git Procedures
+1. `sudo su - apache`
+1. `cd /var/www/omekas`
+1. `git checkout qa`
+1. `git pull`
+1. `git checkout -b modulechanges` (if already created, omit -b)
+1. `git add .`
+1. `git status` (check for all green)
+1. `git commit -m "remove unneeded modules"`
+1. `git status`
+1. `git push origin modulechanges`
+1. `authenticate`
+1. `go to github.com and create a PR for modules changes branch`
+1. `(as long as PR is ok,  I can merge PR)`
+
+
 
