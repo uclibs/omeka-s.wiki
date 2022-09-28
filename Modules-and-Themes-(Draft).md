@@ -27,6 +27,9 @@ The package of Omeka S doesn’t come with any modules, and only one theme, the 
 1. `authenticate`
 1. `go to github.com and create a PR for modules changes branch`
 1. `(as long as PR is ok,  I can merge PR)`
+1. `git checkout qa` (until next upgrade branch)`
+1. `git pull origin qa` (update the files on the server)`
+1. `(see creating change request on wiki page...)`
 
 
 
