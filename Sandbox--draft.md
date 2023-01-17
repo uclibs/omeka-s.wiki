@@ -3,6 +3,7 @@
 1. Will be kept separate from GIT qa and production, as Omeka S upgrades are usually done "manually"
 1. Test major version updates 
 1. Testing new modules or themes for compatibility with version
+1. Creating new themes and modules 
 
 **Workflow**
 1. Test changes (version, modules, themes)
