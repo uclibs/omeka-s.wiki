@@ -1,13 +1,15 @@
-## On libappstest.libraries.uc.edu
-### Exclusions from GIT, on both test and production
+# Update Procedure
+## Notes
+* All updates, other than content related, will go through change management process at UCit. 
+* Exclusions from GIT, on both test and production:
+* > Logs
 
-* Logs
-### Preparation for Updates- Procedure
+## Begin- On libappstest.libraries.uc.edu
+### Generate BackUps
 1. Deactivate all modules in Omeka S admin interface
 1. Backup - Files (from source - all files): `cd /var/www; tar -czf ~/omekas-files-backup-yyymmdd.tar.gz omekas`
-1. Database Backup: `mysqldump -h <host.url> -u <user> -p <database name> > ~/omekas-db-backup-yyyymmdd.mysql`
+1. Database Backup: `mysqldump -h <host.url> -u <user> -p <database name> > ~/omekas-db-backup-yyyymmdd.mysql` 
 
-## All updates, other than content related, will go through change management process at UCit. 
 ### Git Procedure 
 1. `sudo su - apache`
 1. `cd /var/www/omekas`
@@ -48,7 +50,7 @@
 1. Notify stakeholders
 
 
-### Push Updates to Production:  
+### Push Updates to Production (libapps.libraries.uc.edu:  
 1. Deactivate all modules in Omeka S admin interface
 1. Set apache user as owner of all Omeka files: `sudo chown -R apache:apache /var/www/omekas`
 1. Remove unwanted themes (modules?)
