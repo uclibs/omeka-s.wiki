@@ -1,6 +1,6 @@
 
 # Check latest version of themes vs installed theme versions  (https://omeka.org/s/themes/)
-## To Update
+## Themes - To Update
 * login to omekatest
 * cd omekas directory
 * remove old directory (`rm -r <themedirectory>` )
