@@ -9,7 +9,7 @@
 1. Deactivate all modules in Omeka S admin interface
 1. Backup - Files (from source - all files): `cd /var/www; tar -czf ~/omekas-files-backup-yyymmdd.tar.gz omekas`
 1. Database Backup: `mysqldump -h <host.url> -u <user> -p <database name> > ~/omekas-db-backup-yyyymmdd.mysql` 
-   Resulting file location: ./haitzlm/omekas-files-backup-20230309.tar.gz
+1. Resulting file location: ./haitzlm/omekas-files-backup-20230309.tar.gz
 
 ### Git Procedure 
 1. `sudo su - apache`
