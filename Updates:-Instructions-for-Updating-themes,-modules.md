@@ -1,5 +1,6 @@
 
 # Check latest version of themes vs installed theme versions  (https://omeka.org/s/themes/)
+# On Production: test for added CSS to any theme!
 ## Themes - To Update
 * Note that to update a theme, cannot user Easy Admin, as it shows the old install, and will not let you install the new from this page. 
 
