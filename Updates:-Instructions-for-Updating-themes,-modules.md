@@ -1,3 +1,17 @@
+
+# Check latest version of themes vs installed theme versions  (https://omeka.org/s/themes/)
+## To Update
+* login to omekatest
+* cd omekas directory
+* remove old directory (`rm -r <themedirectory>` )
+* go to download https://omeka.org/s/themes/
+* copy download link
+* in modules directory: `wget <download location>`
+
+
+
+
+
 # Omeka S Application
 *Review status in December and Summer to insure up to date on versions. If security releases are needed, do asap
 *Plan major updates for December and after Spring Quarter
