@@ -2,16 +2,22 @@
 # Check latest version of themes vs installed theme versions  (https://omeka.org/s/themes/)
 # On Production: test for added CSS to any theme!
 ## Themes - To Update
-* Note that to update a theme, cannot user Easy Admin, as it shows the old install, and will not let you install the new from this page. 
+* Note that to update a theme, cannot use Easy Admin, as it shows the old install, and will not let you install the new from this page. 
 
 * login to omekatest
 * cd omekas directory
-* remove old directory (`rm -r <themedirectory>` )
+* make backup on server of old directory (`mv -r <themedirectory-old>` )
 * go to download https://omeka.org/s/themes/
 * copy download link
 * in modules directory: `wget <download location>`
+* unzip file `unzip <filename>`
+* check theme in application (all settings saved?)
+* delete old theme directory
 
-
+**From manual (https://omeka.org/s/docs/user-manual/sites/site_theme/):
+`On the Omeka S installation dashboard, go to a Site, then to the Themes page, and verify that you are seeing the new version of the theme.`
+`Check to be sure your settings have been preserved and there are no errors. After this, you can safely delete the old theme folder that you saved to your computer.`
+`To uninstall a theme, simply delete the folder from the /themes directory in your Omeka S installation. All settings on that theme, from all sites, are saved elsewhere and will not be deleted. This means you can reinstall the theme again at a later date and recover your settings.`
 
 
 
