@@ -1,6 +1,8 @@
 
 # Check latest version of themes vs installed theme versions  (https://omeka.org/s/themes/)
 ## Themes - To Update
+* Note that to update a theme, cannot user Easy Admin, as it shows the old install, and will not let you install the new from this page. 
+
 * login to omekatest
 * cd omekas directory
 * remove old directory (`rm -r <themedirectory>` )
