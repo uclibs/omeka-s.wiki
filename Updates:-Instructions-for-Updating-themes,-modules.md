@@ -5,6 +5,7 @@
 * Note that to update a theme, cannot use Easy Admin, as it shows the old install, and will not let you install the new from this page. 
 
 * login to omekatest
+* sudo su - apache
 * cd omekas directory
 * make backup on server of old directory (`mv -r <themedirectory-old>` )
 * go to download https://omeka.org/s/themes/
