@@ -54,9 +54,9 @@
 
 
 ### Push Updates to Production (libapps.libraries.uc.edu:  
+1. Login to libapps.libraries.uc.edu
 1. Deactivate all modules in Omeka S admin interface
 1. Set apache user as owner of all Omeka files: `sudo chown -R apache:apache /var/www/omekas`
-1. Remove unwanted themes (modules?)
 1. Switch to apache user: `sudo su - apache`
 1. Back up the /var/www/omekas directory: `cd /var/www; tar -czf /var/www/backups/omekas-files-backup-yyymmdd.tar.gz omekas`
 1. Back up the database: `mysqldump -h <host.url> -u <user> -p <database name> > /var/www/backups/omekas-db-backup-yyyymmdd.mysql`
