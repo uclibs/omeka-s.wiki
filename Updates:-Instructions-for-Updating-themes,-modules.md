@@ -1,19 +1,29 @@
 
 # Check latest version of themes vs installed theme versions  (https://omeka.org/s/themes/)
 # On Production: test for added CSS to any theme!
-## Themes - To Update
+## Modules/Themes - To Update
 * Note that to update a theme, cannot use Easy Admin, as it shows the old install, and will not let you install the new from this page. 
 
 * login to omekatest
 * sudo su - apache
 * cd omekas directory
-* make backup on server of old directory (`mv -r <themedirectory-old>` )
-* go to download https://omeka.org/s/themes/
+* git status
+* create new git branch for this update
+* git status
+* git checkout -newbranch
+* delete previous backup directory
+* cd themes directory
+* make backup on server of current directory (`cp -R <themedirectory-backup-date>` )
+* go to download pages https://omeka.org/s/themes/ or /modules
 * copy download link
-* in modules directory: `wget <download location>`
+* in themes/modules directory: `wget <download location>`
 * unzip file `unzip <filename>`
+* delete zip file
+* git status 
+* repeat wget, unxip, delete as needed
 * check theme in application (all settings saved?)
-* delete old theme directory
+* can do a git commit of either module or theme update, then move on to the other.
+**git commit -m "Updated themes"
 
 **From manual (https://omeka.org/s/docs/user-manual/sites/site_theme/):
 `On the Omeka S installation dashboard, go to a Site, then to the Themes page, and verify that you are seeing the new version of the theme.`
