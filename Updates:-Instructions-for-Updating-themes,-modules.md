@@ -36,6 +36,7 @@
 * activate or 
 * Upgrade
 * if update fails, rename the BU module created above and restore old version
+* if successful, delete <modulename>BU directory
 
 **From manual (https://omeka.org/s/docs/user-manual/sites/site_theme/):
 `On the Omeka S installation dashboard, go to a Site, then to the Themes page, and verify that you are seeing the new version of the theme.`
