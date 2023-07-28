@@ -26,7 +26,8 @@
 **git commit -m "Updated themes"
 **New**
 **New**
-*- note that in some cases, you have to rename the folder. For example  Omeka-S-module-EasyAdmin-master had to be renamed to EasyAdmin to avoid the "Omeka-S-module-EasyAdmin-master/module  cannot be found" error. 
+*- note that in some cases, you have to rename the folder. For example  Omeka-S-module-EasyAdmin-master had to be renamed to EasyAdmin to avoid the "Omeka-S-module-EasyAdmin-master/module  cannot be found" error. In some modules, the name to rename the module is in the readme file of the module. " Example: "Uncompress files and rename module folder `Generic`."
+
 * de-activate module to be updated (do not deactivate all)
 * delete module folder (CLI)
 * go to Easy Admin 
