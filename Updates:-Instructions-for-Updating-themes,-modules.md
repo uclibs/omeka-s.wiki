@@ -16,14 +16,22 @@
 * make backup on server of current directory (`cp -R <themedirectory-backup-date>` )
 * go to download pages https://omeka.org/s/themes/ or /modules
 * copy download link
-* in themes/modules directory: `wget <download location>`
+* in themes directory: `wget <download location>`
 * unzip file `unzip <filename>`
 * delete zip file
 * git status 
-* repeat wget, unxip, delete as needed
+* repeat wget, unzip, delete as needed
 * check theme in application (all settings saved?)
 * can do a git commit of either module or theme update, then move on to the other.
 **git commit -m "Updated themes"
+**New**
+**New**
+* de-activate module to be updated (do not deactivate all)
+* delete module folder (CLI)
+* go to Easy Admin 
+* upload new module version
+* install
+* activate
 
 **From manual (https://omeka.org/s/docs/user-manual/sites/site_theme/):
 `On the Omeka S installation dashboard, go to a Site, then to the Themes page, and verify that you are seeing the new version of the theme.`
