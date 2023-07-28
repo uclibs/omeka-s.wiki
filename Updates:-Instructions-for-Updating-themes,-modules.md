@@ -26,6 +26,7 @@
 **git commit -m "Updated themes"
 **New**
 **New**
+*- note that in some cases, you have to rename the folder. For example  Omeka-S-module-EasyAdmin-master had to be renamed to EasyAdmin to avoid the "Omeka-S-module-EasyAdmin-master/module  cannot be found" error. 
 * de-activate module to be updated (do not deactivate all)
 * delete module folder (CLI)
 * go to Easy Admin 
