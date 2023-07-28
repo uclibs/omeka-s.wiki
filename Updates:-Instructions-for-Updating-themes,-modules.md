@@ -29,11 +29,13 @@
 *- note that in some cases, you have to rename the folder. For example  Omeka-S-module-EasyAdmin-master had to be renamed to EasyAdmin to avoid the "Omeka-S-module-EasyAdmin-master/module  cannot be found" error. In some modules, the name to rename the module is in the readme file of the module. " Example: "Uncompress files and rename module folder `Generic`."
 
 * de-activate module to be updated (do not deactivate all)
-* delete module folder (CLI)
+* rename module folder (append BU to module folder via -CLI)
 * go to Easy Admin 
 * upload new module version
 * install
-* activate
+* activate or 
+* Upgrade
+* if update fails, rename the BU module created above and restore old version
 
 **From manual (https://omeka.org/s/docs/user-manual/sites/site_theme/):
 `On the Omeka S installation dashboard, go to a Site, then to the Themes page, and verify that you are seeing the new version of the theme.`
