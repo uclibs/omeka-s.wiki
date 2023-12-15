@@ -8,7 +8,10 @@
 ### Generate BackUps
 1. login to libappstest via ssh
 1. Deactivate all modules in Omeka S admin interface
-1. Backup - Files (from source - all files): `cd /var/www; tar -czf ~/omekas-files-backup-yyymmdd.tar.gz omekas`
+1. Keep one backup before current
+1. Backup - Files (from source - all files): `cd /var/www; 
+1. tar -czf ~/omekas-files-backup-yyymmdd.tar.gz omekas`
+1. Check backup has run successfully
 1. Database Backup: `mysqldump -h <host.url> -u <user> -p <database name> > ~/omekas-db-backup-yyyymmdd.mysql` 
 1.>  Error(mysqldump: Couldn't execute 'SELECT COLUMN_NAME, JSON_EXTRACT(HISTOGRAM, '$."number-of-buckets-specified"')  FROM information_schema.COLUMN_STATISTICS                WHERE SCHEMA_NAME = 'omeka_s' AND TABLE_NAME = 'alt_text';': Unknown table 'COLUMN_STATISTICS' in information_schema (1109))_
 
