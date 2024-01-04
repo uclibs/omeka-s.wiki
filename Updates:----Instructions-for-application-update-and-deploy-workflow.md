@@ -9,8 +9,8 @@
 1. login to libappstest via ssh
 1. Deactivate all modules in Omeka S admin interface
 1. Keep one backup before current
-1. Backup - Files (from source - all files): `cd /var/www; 
-1. tar -czf ~/omekas-files-backup-yyymmdd.tar.gz omekas`
+1. Backup - Files (from source - all files): cd /var/www; 
+1. tar -czf ~/omekas-files-backup-yyymmdd.tar.gz omekas
 1. Check backup has run successfully
 1. Database Backup: `mysqldump -h <host.url> -u <user> -p <database name> > ~/omekas-db-backup-yyyymmdd.mysql` 
 1. Resulting file backup file location: ./haitzlm/omekas-files-backup-20230309.tar.gz
