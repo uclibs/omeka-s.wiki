@@ -46,6 +46,7 @@
 1. Review and merge pull request
 1. `git checkout qa` (until next upgrade branch)
 1. `git pull origin qa` (update the files on the server)
+1. reactivate all modules on test to insure compatibility. 
 
 
 ### Change Management
