@@ -68,6 +68,7 @@
 1. On GitHub.com, create a pull request to merge the qa branch into the production branch.
 1. `git checkout -f production`
 1. `git pull`
+1. **Go to page such as :https://libapps.libraries.uc.edu/sites/admin/site if the "update database button is not showing!!**
 1. Go to https://libapps.libraries.uc.edu/sites and click the "Update database" button
 1. Re-activate any new modules, check themes, etc. 
 1. Verify everything works
