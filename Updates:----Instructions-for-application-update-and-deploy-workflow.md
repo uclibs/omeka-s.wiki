@@ -18,6 +18,7 @@
 
 ### Git Procedure 
 1. `sudo su - apache`
+(now in apache home directory, so need to:)
 1. `cd /var/www/omekas`
 1. `git checkout qa`
 1. `git pull`
