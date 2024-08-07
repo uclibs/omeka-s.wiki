@@ -13,7 +13,8 @@
 * git checkout -newbranch
 * delete previous backup directory
 * cd themes directory
-* make backup on server of current directory (`cp -R <themedirectory-backup-date>` )
+* make backup on server of current directory (`cp -R modules modules_backup`- ie make copy of modules called modules_backup)
+* repeat (above) for themes
 * go to download pages https://omeka.org/s/themes/ or /modules
 * copy download link
 * in themes directory: `wget <download location>`
