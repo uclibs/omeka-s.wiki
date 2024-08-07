@@ -11,7 +11,7 @@
 1. Keep one backup before current
 1. Backup - Files (from source - all files): 
 1. cd /var/www; 
-1. tar -czf ~/omekas-files-backup-yyymmdd.tar.gz omekas
+1. tar -czf ~/omekas-files-backup-_**yyymmdd**_.tar.gz omekas
 1. Check backup has run successfully
 1. Database Backup: `mysqldump -h <host.url> -u <user> -p <database name> > ~/omekas-db-backup-yyyymmdd.mysql` 
 1. Resulting file backup file location: ./haitzlm/omekas-files-backup-20230309.tar.gz
