@@ -23,7 +23,7 @@
 1. `git checkout qa`
 1. `git pull`
 1. `(check omeka s for latest version, then modify following line accordingly)
-1. `git checkout -b upgrade-3-1-1` (if already created, omit -b)
+1. `**Create new branch:** git checkout -b upgrade-3-1-1` (if already created, omit -b)
 1. Go to https://omeka.org/s/download/ and copy the download button link (be sure to get link version without site tracking code appended)
 1. `cd /tmp`
 1. `wget <copied link>`
